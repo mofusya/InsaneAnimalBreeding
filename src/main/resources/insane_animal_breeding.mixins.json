@@ -1,10 +1,11 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "net.mofusya.examplemod.mixin",
+  "package": "net.mofusya.insane_animal_breeding.mixin",
   "compatibilityLevel": "JAVA_17",
-  "refmap": "examplemod.refmap.json",
+  "refmap": "insane_animal_breeding.refmap.json",
   "mixins": [
+    "MobMixin"
   ],
   "client": [
   ],
